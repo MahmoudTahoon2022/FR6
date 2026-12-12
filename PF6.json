@@ -1,9 +1,0 @@
-{
-  "devices": {
-    "PF6": {
-      "version": "1.1",
-      "bin": "https://raw.githubusercontent.com/MahmoudTahoon2022/PF6/main/1.1.bin",
-      "force": false
-    }
-  }
-}
