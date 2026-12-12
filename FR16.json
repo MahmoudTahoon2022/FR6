@@ -1,0 +1,9 @@
+{
+  "devices": {
+    "FR16": {
+      "version": "1.1",
+      "bin": "https://raw.githubusercontent.com/MahmoudTahoon2022/FR16/main/1.1.bin",
+      "force": false
+    }
+  }
+}
